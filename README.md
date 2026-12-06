@@ -15,7 +15,7 @@ Coming soon: my first projects will be listed here.
 
 ### Contact
 - Email: umut.gul.dev@gmail.com
-- LinkedIn: [www.linkedin.com/in/umut-gül-703845437]
+- LinkedIn: www.linkedin.com/in/umut-gül-703845437
 
 
 <!--
