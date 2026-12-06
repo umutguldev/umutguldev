@@ -5,7 +5,6 @@ I'm **Umut Gül**, a freshman studying Computer Programming at Izmir Vocational 
 ### What I'm Working On
 - Planning to graduate and transfer into Software Engineering at Dokuz Eylül University
 - Improving my C++ and C# skills by building real projects
-- Learning to use AI coding tools effectively while understanding and reviewing the code myself
 
 ### Tech
 C# · C++ · Git · JavaScript 
